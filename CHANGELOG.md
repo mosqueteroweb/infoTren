@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.8.3 — 22 de diciembre de 2026
+
+**Autor: Mosqueteroweb.** Corrección: al actualizarse, InfoTren borraba también los archivos guardados de las demás apps web del mismo dominio (mosqueteroweb.github.io), como Img2FEN, que dejaban de funcionar sin conexión hasta volver a abrirlas con internet. Ahora solo borra sus propias versiones antiguas.
+
 ## 1.8.2 — 3 de noviembre de 2026
 
 **Autor: Mosqueteroweb.** Ajustes para móviles plegables (auditoría de UX en Galaxy Z Fold8). En pantallas estrechas, los trenes destacados y los filtros de «En circulación» ocupan una sola fila que se desliza de lado, así que la lista empieza en la primera pantalla; con A+ siguen repartiéndose en varias filas. Hasta 1023 px se muestran tarjetas en lugar de la tabla de 8 columnas, que no cabía en la pantalla interior de un plegable (832 px) y dejaba fuera el botón de cada tren; de 600 a 1023 px las tarjetas van en dos columnas. Los botones de la cabecera pasan de 40 a 48 px y los de zoom del mapa de 30 a 44 px.

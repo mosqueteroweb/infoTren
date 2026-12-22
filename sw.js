@@ -1,4 +1,4 @@
-const CACHE_NAME = 'infotren-1.8.2';
+const CACHE_NAME = 'infotren-1.8.3';
 const VERSION = CACHE_NAME.replace('infotren-', '');
 const ASSETS = [
     './',
@@ -31,7 +31,8 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
     event.waitUntil(
         caches.keys().then((keys) =>
-            Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+            // Solo las cachés antiguas de InfoTren: el dominio mosqueteroweb.github.io se comparte con otras PWA
+            Promise.all(keys.filter((k) => k.startsWith('infotren-') && k !== CACHE_NAME).map((k) => caches.delete(k)))
         )
     );
     self.clients.claim();
